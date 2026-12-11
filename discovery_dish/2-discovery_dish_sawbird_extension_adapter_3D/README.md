@@ -27,9 +27,13 @@ Local verification with OpenSCAD 2025.05.01 rendered the SCAD to a temporary STL
 
 The 29 mm dish-side section, 90 mm straight chamber, and 8 mm flange transition total 127 mm. The three inner reinforcement islands locally reduce clearance behind the Ø45 mm mouth, so that diameter does not describe an unobstructed cylindrical passage. The source also notes only approximately 0.85 mm nominal material between an insert cavity and the mouth at the mating face. Reinforcement improves deeper sections; verify insert installation and actual mating clearances on the print.
 
-![CAD views of the extension adapter](pictures/extensor_adapter_drawings.jpg)
+<a href="pictures/extensor_adapter_drawings.jpg">
+  <img src="pictures/extensor_adapter_drawings.jpg" alt="CAD views of the extension adapter" width="650">
+</a>
 
-![Section drawing showing the chamber and axial dimensions](pictures/extensor_adapter_drawings2.jpg)
+<a href="pictures/extensor_adapter_drawings2.jpg">
+  <img src="pictures/extensor_adapter_drawings2.jpg" alt="Section drawing showing the chamber and axial dimensions" width="650">
+</a>
 
 ## Printing and inserts
 
@@ -44,11 +48,17 @@ Two M3 brass heat-set insert types were tested:
 
 Insert fit depends on actual insert geometry, knurl dimensions, and printing tolerances. The nominal Ø4.8 mm pocket should not be treated as a universal recommendation for every M3 insert. Verify fit on a sample and avoid distorting the thin interface region during heat setting.
 
-![Installed brass heat-set insert in the red ASA prototype](pictures/Inserto_termico_M3.jpg)
+<a href="pictures/Inserto_termico_M3.jpg">
+  <img src="pictures/Inserto_termico_M3.jpg" alt="Installed brass heat-set insert in the red ASA prototype" width="650">
+</a>
 
-![Helix-side interface with three M3 mounting points](pictures/lna_extensor_detail1.jpg)
+<a href="pictures/lna_extensor_detail1.jpg">
+  <img src="pictures/lna_extensor_detail1.jpg" alt="Helix-side interface with three M3 mounting points" width="650">
+</a>
 
-![Red ASA extension prototype](pictures/lna_extensor_detail3.jpg)
+<a href="pictures/lna_extensor_detail3.jpg">
+  <img src="pictures/lna_extensor_detail3.jpg" alt="Red ASA extension prototype" width="600">
+</a>
 
 ## Mechanical installation
 

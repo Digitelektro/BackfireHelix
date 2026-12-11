@@ -8,13 +8,21 @@ This installation combines Digitelektro's 1.7 GHz LHCP Backfire Helix and reflec
 
 The helix attaches to the adapter with three M3 fasteners and brass heat-set inserts. Its SMA male PCB feed connects directly to the SAWbird+ GOES input. The adapter fits over the Discovery Dish central feed support tube, measured at approximately 20.0–20.1 mm outer diameter, through its nominal Ø20.3 mm opening. The Discovery Dish's existing clamping mechanism secures the central support tube and allows axial adjustment; it does not directly secure the red adapter. The adapter has no lateral clamping screws, so its mechanical engagement with the support tube must be checked separately for adequate retention.
 
-![Complete red ASA feed and extension assembly](pictures/assembled_antenna_1.jpg)
+<a href="pictures/assembled_antenna_1.jpg">
+  <img src="pictures/assembled_antenna_1.jpg" alt="Complete red ASA feed and extension assembly" width="600">
+</a>
 
-![Red ASA Backfire Helix installed at the Discovery Dish focus](pictures/assembled_antenna2.jpg)
+<a href="pictures/assembled_antenna2.jpg">
+  <img src="pictures/assembled_antenna2.jpg" alt="Red ASA Backfire Helix installed at the Discovery Dish focus" width="600">
+</a>
 
-![Black ASA Backfire Helix installation](pictures/assembled_antenna3.jpg)
+<a href="pictures/assembled_antenna3.jpg">
+  <img src="pictures/assembled_antenna3.jpg" alt="Black ASA Backfire Helix installation" width="600">
+</a>
 
-![SAWbird+ GOES installation behind the helix reflector](pictures/assembled_helix_lna.jpg)
+<a href="pictures/assembled_helix_lna.jpg">
+  <img src="pictures/assembled_helix_lna.jpg" alt="SAWbird+ GOES installation behind the helix reflector" width="650">
+</a>
 
 The following photographs show the central feed support and its existing mechanical clamps, together with the measured tube diameter. Preserve the existing dish hardware and check the final feed position before fine-tuning the match.
 
@@ -24,13 +32,19 @@ Optimize the Backfire Helix feed position along the Discovery Dish's central sup
 
 In this installation, the best position corresponded to approximately **7.5 cm**, as illustrated by the ruler in the photograph below. This measurement is specific to this installation and the ruler reference shown; it is not a universal focal distance or general Discovery Dish specification. The exact physical measurement endpoints are not documented.
 
-![Installation-specific axial position indicated by the ruler](pictures/assembled_antenna4.jpg)
+<a href="pictures/assembled_antenna4.jpg">
+  <img src="pictures/assembled_antenna4.jpg" alt="Installation-specific axial position indicated by the ruler" width="650">
+</a>
 
 Once the optimum position is found, secure the Discovery Dish's existing support-tube clamp and verify alignment. Check the adapter-to-tube retention independently.
 
-![Discovery Dish central feed support and existing clamping hardware](pictures/assembled_antenna5.jpg)
+<a href="pictures/assembled_antenna5.jpg">
+  <img src="pictures/assembled_antenna5.jpg" alt="Discovery Dish central feed support and existing clamping hardware" width="650">
+</a>
 
-![Central tube diameter measurement](pictures/diameter_lna_extensor_tube.jpg)
+<a href="pictures/diameter_lna_extensor_tube.jpg">
+  <img src="pictures/diameter_lna_extensor_tube.jpg" alt="Central tube diameter measurement" width="650">
+</a>
 
 ## Elektro-L3 LRIT Reception Test
 
@@ -45,7 +59,9 @@ The following results are Brumi-2021's practical reception observations, not a c
 | Average demodulator SNR | Approximately 7.7 dB |
 | Decoder status | Successful Viterbi and deframer synchronization |
 
-![SatDump Elektro-L3 LRIT reception test](pictures/satdump_real_rececption_test.jpg)
+<a href="pictures/satdump_real_rececption_test.jpg">
+  <img src="pictures/satdump_real_rececption_test.jpg" alt="SatDump Elektro-L3 LRIT reception test" width="800">
+</a>
 
 Similar practical LRIT sensitivity was observed with the Airspy Mini and an **RTL-SDR Blog V4**. The RTL-SDR Blog V4's integrated bias-T supplied DC power to the Nooelec SAWbird+ GOES LNA through the coaxial cable, eliminating the separate external DC bias injector used in the Airspy Mini test setup. This observation is not a calibrated receiver noise-figure comparison.
 
